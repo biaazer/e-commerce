@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportFit - Roupas Esportivas de Alta Performance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="style.css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+     
+            <div class="flex items-center">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ea5344f1-527b-4beb-86c1-1dcc0d50853a.png" alt="Logo SportFit - Letras em negrito com design moderno e ícone de atleta correndo ao lado" class="h-12">
+            </div>
+            
+       
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html">Home</a>
+                <a href="produto.html">Produtos</a>
+                <a href="about.html">Quem Somos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <button onclick="openSearchModal()" class="text-gray-600 hover:text-blue-500">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button onclick="openCartModal()" class="text-gray-600 hover:text-blue-500 relative">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" class="absolute -top-2 -right-2 bg-blue-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span>
+                </button>
+                <button onclick="showSection('register')" class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition ml-2">
+                    Cadastre-se
+                </button>
+                
+      
+                <button id="mobile-menu-button" class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
+            <a href="#" onclick="showSection('home')" class="block py-2 border-b border-gray-100">Home</a>
+            <a href="#" onclick="showSection('products')" class="block py-2 border-b border-gray-100">Produtos</a>
+            <a href="#" onclick="showSection('about')" class="block py-2 border-b border-gray-100">Quem Somos</a>
+            <a href="#" onclick="showSection('contact')" class="block py-2 border-b border-gray-100">Contato</a>
+            <a href="#" onclick="showSection('register')" class="block py-2">Cadastre-se</a>
+        </div>
+    </header>
+    <div class="container mx-auto px-4">
+                <h1 class="text-3xl font-bold mb-12 text-center">Quem Somos</h1>
+                
+                <div class="flex flex-wrap items-center mb-16">
+                    <div class="w-full md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7c7a9bea-a509-4b45-b7fe-e9b29513d933.png" alt="Equipe diversificada de funcionários da SportFit sorrindo em frente à loja física com prateleiras de produtos ao fundo" class="rounded-lg shadow-lg w-full">
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h2 class="text-2xl font-bold mb-4">Nossa História</h2>
+                        <p class="mb-4 text-gray-700">Fundada em 2015 por um grupo de atletas apaixonados, a SportFit nasceu da necessidade de oferecer roupas esportivas que realmente acompanham a performance dos atletas, sem sacrificar o estilo ou conforto.</p>
+                        <p class="mb-4 text-gray-700">Começamos como uma pequena loja física no Rio de Janeiro e hoje estamos presentes em todo o Brasil com 15 lojas físicas e nosso e-commerce, que atende todo o território nacional.</p>
+                        <p class="text-gray-700">Nossa missão é equipar atletas de todos os níveis com vestuário de qualidade que melhore seu desempenho e aumente sua confiança.</p>
+                    </div>
+                </div>
+                
+                <div class="mb-16">
+                    <h2 class="text-2xl font-bold mb-8 text-center">Nossos Valores</h2>
+                    
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                            <div class="text-blue-500 text-4xl mb-4">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Qualidade</h3>
+                            <p class="text-gray-600">Usamos apenas materiais de primeira linha testados por atletas profissionais</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                            <div class="text-blue-500 text-4xl mb-4">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Sustentabilidade</h3>
+                            <p class="text-gray-600">70% de nossos tecidos são feitos de materiais reciclados ou sustentáveis</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                            <div class="text-blue-500 text-4xl mb-4">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Paixão por Esporte</h3>
+                            <p class="text-gray-600">Acreditamos no poder transformador do esporte na vida das pessoas</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/2 p-8 md:p-12">
+                            <h2 class="text-2xl font-bold mb-4">Nossa Equipe</h2>
+                            <p class="mb-6 text-gray-700">Contamos com uma equipe de mais de 150 profissionais apaixonados por esporte, desde designers especializados em ergonomia até ex-atletas que testam nossos produtos em condições reais.</p>
+                            <button class="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600 transition">
+                                CONHEÇA NOSSA EQUIPE
+                            </button>
+                        </div>
+                        <div class="md:w-1/2">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b16d1812-1d14-4aa5-b9f3-776a927397d6.png" alt="Grupo diversificado de colaboradores da SportFit em ambiente de trabalho moderno com computadores e protótipos de roupas" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+        <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ea5344f1-527b-4beb-86c1-1dcc0d50853a.png" alt="Logo SportFit" class="h-10 mb-4">
+                    <p class="text-gray-400">Roupas esportivas de alta performance para todos os tipos de atletas.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Institucional</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Quem somos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Nossas lojas</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Trabalhe conosco</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Política de privacidade</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Termos de uso</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Atendimento</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Central de ajuda</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Meus pedidos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Trocas e devoluções</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Formas de pagamento</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Frete e entregas</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">Cadastre-se para receber nossas promoções</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Seu e-mail" class="px-4 py-2 text-gray-800 rounded-l w-full">
+                        <button class="bg-blue-500 px-4 py-2 rounded-r hover:bg-blue-600 transition">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <div class="mt-6 flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2023 SportFit. Todos os direitos reservados.</p>
+                <p class="mt-2">CNPJ: 12.345.678/0001-99</p>
+            </div>
+        </div>
+    </footer>
+</body>
